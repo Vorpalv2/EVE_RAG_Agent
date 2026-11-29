@@ -1,3 +1,18 @@
+
+<!-- Tech stack badges — generated from project summary -->
+
+![Static Badge](https://img.shields.io/badge/TypeScript-v7.0-3178C6?logo=typescript&logoColor=white&color=3178C6)
+![Static Badge](https://img.shields.io/badge/Node.js-v24-339933?logo=nodedotjs&logoColor=white&color=339933)
+![Static Badge](https://img.shields.io/badge/Eve-v1.6-000000?logo=eve&logoColor=white&color=000000)
+![Static Badge](https://img.shields.io/badge/Supabase-v2.110-3ECF8E?logo=supabase&logoColor=white&color=3ECF8E)
+![Static Badge](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white&color=000000)
+![Static Badge](https://img.shields.io/badge/Google_Gemini-v3.6-8E75B2?logo=googlegemini&logoColor=white&color=8E75B2)
+![Static Badge](https://img.shields.io/badge/Zod-v4.4-408AFF?logo=zod&logoColor=white&color=408AFF)
+![Static Badge](https://img.shields.io/badge/Vercel_AI_SDK-v7.0-000000?logo=vercel&logoColor=white&color=000000)
+
+Production-ready RAG agent built on the **Eve framework (v1.6.0)** — handles ingestion, embedding, and retrieval with zero glue code.
+
+
 Most RAG demos die the second you need real ingestion, real retrieval, and real deployment.
 
 I built **EVE_RAG_Agent** to fix that — not another LangChain wrapper, but a proper agent-native RAG system.
