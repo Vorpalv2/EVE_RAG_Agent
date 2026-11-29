@@ -13,15 +13,17 @@
     "typecheck": "tsc"
   },
   "dependencies": {
+    "@google/genai": "^3.6.1",
     "@supabase/ssr": "^0.12.3",
     "@supabase/supabase-js": "^2.110.8",
     "@vercel/connect": "0.4.2",
     "ai": "^7.0.34",
-    "eve": "^0.27.6",
+    "eve": "^1.6.0",
     "zod": "4.4.3"
   },
   "devDependencies": {
     "@types/node": "24.x",
+    "just-bash": "^3.6.1",
     "microsandbox": "^0.5.10",
     "typescript": "7.0.2"
   },
